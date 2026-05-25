@@ -1,0 +1,20 @@
+name: jenkins-devops
+
+services:
+  jenkins:
+    image: jenkins/jenkins:2.565
+    container_name: jenkins-devops-jenkins
+    command:
+      - --httpKeepAliveTimeout=600000
+    privileged: true
+    user: root
+    ports:
+      - "8080:8080"
+      - "50000:50000"
+    volumes:
+      - jenkins_home:/var/jenkins_home
+      - /var/run/docker.sock:/var/run/docker.sock # Allows Jenkins to use host's Docker
+    restart: unless-stopped
+
+volumes:
+  jenkins_home:

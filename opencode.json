@@ -1,0 +1,13 @@
+{
+  "$schema": "https://opencode.ai/config.json",
+  "mcp": {
+    "jenkins": {
+      "type": "remote",
+      "url": "http://localhost:8080/mcp-server/mcp",
+      "oauth": false,
+      "headers": {
+        "Authorization": "Basic YWRtaW46MTExZTAwY2Y2NzE1MTZmMTBlMjJhOWVmYWY1ZGMxZTM4OQ=="
+      }
+    }
+  }
+}
